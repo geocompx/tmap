@@ -153,8 +153,9 @@ The correct answer is four groups, all with just one layer.
 Each *group* is put on top of the previous one -- **tmap** uses a layered approach.
 The first *group* represents elevation data with a continuous color scale style, a color palette called `"geyser"`, and a legend title.
 The second *group* shows the borders of Slovenia with the default aesthetics, while the third *group* presents the railroad network (the `slo_railroads` object), with each line's width based on the values from the `"track_width"` column, but with a legend hidden.
-The last *group* is similar to our previous example with fixed symbol shapes and sizes related to the `"elevation"` attribute, but also with the legend title instead of the map title.
-Additionally, we use the `tm_title()` function to add a map title and `tm_layout()` to modify the general appearance of the map.
+The last *group* uses the same triangle shape for all cities and varies the symbol size according to the `"population"` attribute.
+Here, we specify a title for the size legend and use `tm_title()` to add the map title.
+We also use `tm_layout()` to modify the general appearance of the map.
 You can also notice that we can control scales of various map variables, such as color, size, or width, with the `tm_scale_*()` function and customize legends with the `tm_legend()` function.
 
 \index{graticules}
@@ -218,7 +219,7 @@ The **tmap** package makes the creation of facet maps, also known as small multi
 In such maps, the same data is visualized in several panels, each showing a different subset of the data.
 The panels may represent different variables, time periods, or spatial extents.
 
-The `slo_regions` object contains the administrative regions of Slovenia with their names, population density (`gdppercap`), GDP per capita (`gdppercap`), region group name (`region_group`), and other attributes.
+The `slo_regions` object contains the administrative regions of Slovenia with their names, population density (`pop_dens`), GDP per capita (`gdppercap`), region group name (`region_group`), and other attributes.
 One way to visualize this data as facets is to specify selected columns as map variables in the map layer function (e.g., `tm_polygons()`) (@fig-sec-facets1).
 
 ```{r}
