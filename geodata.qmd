@@ -471,11 +471,11 @@ worldvector
 
 The `worldvector` object has MULTIPOLYGON geometry type, where each feature (row) can consist of one or more polygons.
 Each polygon's vertices are represented by a pair of values (`dimension: XY`).
-Bounding box allows to understand the spatial extension of the input data. 
+The bounding box shows the spatial extent of the input data.
 Finally, it has `r ifelse(sf::st_crs(worldvector)$IsGeographic, "geographic", "projected")` CRS named `r sf::st_crs(worldvector)$Name` (you can learn more about Coordinate Reference Systems in @sec-map-projections).
 
 Spatial vector data of class `sf` can be also obtained using other R data packages.
-For example, **rnaturalearth** allows to download world map data, **osmdata** imports OpenStreetMap data, and **tigris** loads TIGER/Line data of the US Census Bureau as `sf` objects.
+For example, **rnaturalearth** allows downloading world map data, **osmdata** imports OpenStreetMap data, and **tigris** loads TIGER/Line data of the US Census Bureau as `sf` objects.
 More data packages can be found in the CRAN Task View: Analysis of Spatial Data at <https://cran.r-project.org/view=Spatial>.
 
 <!-- The **tmap** package accepts spatial vector data objects from both **sf** and **sp** packages. -->
@@ -526,7 +526,7 @@ This package also has support for both spatial vector and raster data cubes.
 Its main class, `stars`, is built as a list of matrices or arrays with metadata describing their dimensions.
 The **stars** package is also well integrated with **sf**, with many `st_` functions (such as `st_crs()`) working also on `stars` objects.
 
-The `read_stars()` function allow to read both simple and multidimensional spatial raster data from a file^[The **stars** package also has a function `read_ncdf()` aimed at improved reading of NetCDF files.].
+The `read_stars()` function allows reading both simple and multidimensional spatial raster data from a file^[The **stars** package also has a function `read_ncdf()` aimed at improved reading of NetCDF files.].
 This function requires at least one argument with a filename to be read. 
 
 ```{r}

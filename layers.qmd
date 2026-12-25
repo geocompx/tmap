@@ -258,7 +258,7 @@ tm_shape(slo_railroads) +
 ```
 
 Lines can be presented using different colors, widths, or types (@sec-map-variables).
-This allows to show a hierarchy (for example, increased line widths for higher capacity roads) or distinguish between types of objects (for example, blue rivers comparing to gray roads).
+This allows showing a hierarchy (for example, increased line widths for higher capacity roads) or distinguishing between types of objects (for example, blue rivers comparing to gray roads).
 
 ## Text {#sec-text}
 
@@ -346,7 +346,7 @@ tm +
 ```
 
 To automatically adjust the position of text labels to avoid overlapping with other features, we can use the `point.label` argument in the `opt_tm_text()` function.
-When set to `TRUE`, it use an algorithm to find the best position for each label, which can be useful when there are many overlapping features or when the labels are too close to each other.
+When set to `TRUE`, it uses an algorithm to find the best position for each label, which can be useful when there are many overlapping features or when the labels are too close to each other.
 
 ```{r}
 #| label: tmtext6
@@ -526,7 +526,7 @@ view_map(tmbasemap1, "tmbasemap1")
 
 In the above code, we made two basemaps available: `"OpenStreetMap"` and `"OpenTopoMap"`, and for the map legend purpose, we renamed them as `StreetMap` and `TopoMap`.
 A complete list of available basemaps is in the `leaflet::providers` object and on the https://leaflet-extras.github.io/leaflet-providers/preview/ website^[Additional details can be found in the `leaflet::providers.details` object].
-The `tm_basemap(NULL)` function allows to disable basemaps entirely. 
+The `tm_basemap(NULL)` function allows disabling basemaps entirely.
 <!-- some more advanced ideas: -->
 <!-- explain why some providers do not work -->
 <!-- ?do we need to register somewhere?: -->

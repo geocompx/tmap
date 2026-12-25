@@ -528,7 +528,7 @@ st_crs("EPSG:3035")
 \index{crs objects}
 A `crs` object contains Well Known Text (WKT).
 It includes a specification of the used datum as well as information on how to transform it into other CRSs.
-Understanding the exact content of the WTK is not important for most users, since it is not needed to write a WKT yourself.
+Understanding the exact content of the WKT is not important for most users, since it is not needed to write a WKT yourself.
 
 \index{crs objects}
 \index{EPSG}

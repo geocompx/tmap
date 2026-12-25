@@ -74,7 +74,7 @@ tm +
   tm_layout(color.saturation = 0.7)
 ```
 
-The `color.sepia_intensity` argument allows to apply a sepia filter to the map.
+The `color.sepia_intensity` argument allows applying a sepia filter to the map.
 <!-- explain? -->
 Its value can be set between `0` and `1`, where `0` means no sepia filter (i.e., the map is colorful, default), and `1` means full sepia filter (i.e., the map is brownish) (@fig-layout-sepia).
 The sepia filter is a popular effect that gives the map a vintage look.
@@ -144,7 +144,7 @@ Other arguments that can be used to customize the frame are `frame.r` and `frame
 The first one makes the corners of the frame rounded -- the value of `0` means no rounding, while `30` means that the corners are rounded with a radius of 30.^[The `tm_layout()` also has an `r` argument, which is used to round the corners of the all the map elements, including the map frame, but also legend's frame, etc.]
 <!-- -- units? ranges of values? -->
 <!-- from 0 to 180? try 180 as a footnote? -->
-The second one allows to add a second frame line around the frame.
+The second one allows adding a second frame line around the frame.
 
 ```{r}
 #| label: frame2
@@ -308,7 +308,7 @@ The **tmap** package has two mechanisms to select a font family.
 The first one is by specifying one of three general font families: `"serif"`, `"sans"`, or `"monospace"`.
 It tries to match the selected general font family with a font family existing on the operating system^[See <https://github.com/r-lib/systemfonts#system-defaults> for more details.].
 For example, `"serif"` could be the `"Times"` font family, `"sans"` -- `"Helvetica"` or `"Arial"`, and `"monospace"` -- `"Courier"` (@fig-fonts-1).
-The second mechanism allows to select a font family based on its name (e.g., `"Times"` or `"Palatino"`).
+The second mechanism allows selecting a font family based on its name (e.g., `"Times"` or `"Palatino"`).
 Next, a member of the selected font families can be selected with one of the font faces: `"plain"`, `"italic"`, `"bold"`, and `"bold.italic"` (@fig-fonts-2).
 
 <!-- build-in fonts only -->
@@ -357,7 +357,7 @@ tm +
 
 The second way is to specify just some text elements independently (@fig-mfonts-2).
 Many **tmap** functions, such as `tm_text()` or `tm_credits()`, have their own `fontfamily` and `fontface` arguments that can be adjusted.
-Additionally, `tm_layout()` allows to customize fonts for other map elements using prefixed arguments, such as, `title.fontface` or `legend.title.fontfamily`.
+Additionally, `tm_layout()` allows customizing fonts for other map elements using prefixed arguments, such as, `title.fontface` or `legend.title.fontfamily`.
 
 ```{r}
 #| label: font2

@@ -83,7 +83,7 @@ Moreover, the order of layers is essential when using facets for two reasons:
 2. Each layer lies on top of the previous one, so the last layer is the one that is in the foreground.
 
 @fig-facets4 has the `slo_borders` layer first, which means that the borders of Slovenia are drawn first -- each facet will have the same extent and the borders will be visible in each facet.
-Next, the `slo_regions_ts` layer is added and faceted by the `region_group` variable.
+Next, the `slo_regions` layer is added and faceted by the `region_group` variable.
 This results in a map where each facet shows the GDP per capita for different region groups with the borders of Slovenia in the background.
 
 ```{r}
@@ -97,7 +97,7 @@ tm_shape(slo_borders) +
   tm_facets(by = "region_group", nrow = 2)
 ```
 
-On the other hand, @fig-facets5 has the `slo_regions_ts` layer first, which means that the GDP per capita is drawn first, and then the borders of Slovenia are added.
+On the other hand, @fig-facets5 has the `slo_regions` layer first, which means that the GDP per capita is drawn first, and then the borders of Slovenia are added.
 This results in a map where each facet zooms into a specific region group, showing the GDP per capita for that group.
 
 ```{r}
@@ -111,7 +111,7 @@ tm_shape(slo_regions) +
 ```
 
 What to do in case we want to keep the borders layer on the top, but also have its extent in every panel?
-In this case, we may either set the `slo_borders` layer as a main one (`tm_shape(slo_borders, is.main = TRUE)`; @sec-shapes-hierarchy) or set the `free.coords` argument of `tm_facets()` to FALSE -- then each facet will use the complete extent of the provided `slo_regions_ts` data.
+In this case, we may either set the `slo_borders` layer as a main one (`tm_shape(slo_borders, is.main = TRUE)`; @sec-shapes-hierarchy) or set the `free.coords` argument of `tm_facets()` to FALSE -- then each facet will use the complete extent of the provided `slo_regions` data.
 
 ```{r}
 #| eval: false
@@ -135,7 +135,7 @@ At the same time, **tmap** provides several specialized functions for creating f
 
 The most common ones are:
 
-- `tm_facets_wrap()` -- creates facets that wrap around the specified variable -- it can be thought as a one-dimensional grid of panels
+- `tm_facets_wrap()` -- creates facets that wrap around the specified variable -- it can be thought of as a one-dimensional grid of panels
 - `tm_facets_grid()` -- creates facets in a two-dimensional grid, where the specified variables define the rows and columns
 
 @fig-facets7 shows how to use `tm_facets_wrap()` to create facets for the `region_group` variable, wrapping the panels into two rows.

@@ -453,7 +453,7 @@ tm_shape(sat) +
 ```
 
 ::: {.callout-note}
-The `tm_vars()` function allows to specify more than one variable to be visualized at the same time. 
+The `tm_vars()` function allows specifying more than one variable to be visualized at the same time.
 This is useful when we want to present a few variables as facets or combine multiple variables or layers to create a color composite image (`tm_rgb()`), a bivariate map, or an animation.
 Its main arguments: 
 

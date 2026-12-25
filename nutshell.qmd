@@ -54,7 +54,7 @@ qtm(slo_cities)
 ```
 
 The `qtm()` function customizes many map elements for the provided *shape object*.
-For example, we can change the shapes of the points in `slo_cities`, make their sizes related to the the `"population"` argument, and add a title (@fig-qtm-2).
+For example, we can change the shapes of the points in `slo_cities`, make their sizes related to the `"population"` argument, and add a title (@fig-qtm-2).
 
 ```{r}
 #| label: qtm2

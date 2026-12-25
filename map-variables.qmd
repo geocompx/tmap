@@ -373,7 +373,7 @@ The default color palette for positive numerical variables is `"blues3"` as seen
 On the other hand, when the given variable has both negative and positive values, then **tmap** uses the `"pu_gn"` color palette, with purple colors below the midpoint value, light gray color around the midpoint value, and green colors above the midpoint value.
 The use of diverging color palettes can be adjusted using the `midpoint` argument. 
 It has a value of 0 as the default, however, it is possible to change it to any other value.
-For example, we want to create a map that shows regions with population density (`pop_dens`) below and above the median value of about 101 people per square kilometer.
+For example, we want to create a map that shows regions with population density (`pop_dens`) below and above the mean value of about 101 people per square kilometer.
 To do that, we just need to set the `midpoint` argument to this value (@fig-tmmidpoint-2).
 
 ```{r}
@@ -393,15 +393,14 @@ tm_shape(slo_regions) +
 #| fig-cap: "Examples of maps with different midpoints used."
 #| fig-subcap:
 #|   - default sequential color palette
-#|   - diverging color palette around the midpoint value of 73
+#|   - diverging color palette around the midpoint value of 101
 #| fig-height: 2
 <<tmpals1>>
 <<tmmidpoint2>>
 ```
 
-Now, the regions with low population density are presented with purple colors, light gray areas represent countries with population density around the median value (the `midpoint` in our case), and the regions with high population density are represented by green colors.
+Now, the regions with low population density are presented with purple colors, light gray areas represent regions with population density around the mean value (the `midpoint` in our case), and the regions with high population density are represented by green colors.
 
-The above examples all contain several polygons with missing values of a given variable.
 Objects with missing values are, by default, represented by gray color and a related legend label *Missing*.
 However, it is possible to change this color with the `value.na` argument and its label with `label.na`.
 
@@ -572,7 +571,7 @@ This allows us to not only locate different cities on the map but also different
 ```{r}
 #| label: fig-tmtextsize
 #| message: false
-#| fig-cap: "Example of a map where text sizes represent elevations of the slo_cities."
+#| fig-cap: "Example of a map where text sizes represent city populations."
 tm_shape(slo_cities) +
   tm_text(text = "name", size = "population") +
   tm_layout(legend.outside = TRUE)

@@ -46,7 +46,7 @@ The positioning is done via the `position` argument, which can take a variety of
 The most common are:
 
 - A character vector with two elements, where the first is the horizontal position and the second is the vertical position, e.g., `c("left", "top")`  (@fig-positions-in-scheme).
-- `tm_pos_in()`: a function that allows to control the position inside the map frame.
+- `tm_pos_in()`: a function that allows control over the position inside the map frame.
 The first argument is the horizontal position and the second is the vertical position. 
 E.g., `tm_pos_in("left", "top")` locates a component in the top left corner of the map frame.
 This function can also take additional arguments to control the position more precisely, including their justification and alignment.
@@ -131,7 +131,7 @@ tm_shape(slo_elev) +
 
 \index{positions!justification}
 There is one important difference between specifying the position with a vector and with the `tm_pos_in()` function.
-The latter allows to control the position more precisely with additional arguments -- `just.h`, `just.v`, `align.h`, and `align.v`.
+The latter allows more precise control over the position with additional arguments -- `just.h`, `just.v`, `align.h`, and `align.v`.
 The `just.h` and `just.v` only work when the position is specified with numbers between 0 and 1, and they arguments control the justification of the map component to that position.
 Take a look at @fig-justification.
 The central map component is based on the default justification, which is `just.h = "left"` and `just.v = "top"` -- it means that the positioning starts from the top left corner of the map component.
