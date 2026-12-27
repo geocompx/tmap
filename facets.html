@@ -81,9 +81,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-367890937a35bb4eb4e0df33e603480e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-367890937a35bb4eb4e0df33e603480e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-367890937a35bb4eb4e0df33e603480e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light"><script id="quarto-search-options" type="application/json">{
+<link href="site_libs/bootstrap/bootstrap-882f2447ab2a9ef4491d2652e1bf9a22.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-882f2447ab2a9ef4491d2652e1bf9a22.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-882f2447ab2a9ef4491d2652e1bf9a22.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light"><script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
   "collapse-after": 3,
@@ -479,7 +479,7 @@ Figure&nbsp;16.3: Facets for multiple variables over time.
 <li>The first layer in the map is used to determine the extent of the map.</li>
 <li>Each layer lies on top of the previous one, so the last layer is the one that is in the foreground.</li>
 </ol>
-<p><a href="#fig-facets4" class="quarto-xref">Figure&nbsp;<span>16.4</span></a> has the <code>slo_borders</code> layer first, which means that the borders of Slovenia are drawn first – each facet will have the same extent and the borders will be visible in each facet. Next, the <code>slo_regions_ts</code> layer is added and faceted by the <code>region_group</code> variable. This results in a map where each facet shows the GDP per capita for different region groups with the borders of Slovenia in the background.</p>
+<p><a href="#fig-facets4" class="quarto-xref">Figure&nbsp;<span>16.4</span></a> has the <code>slo_borders</code> layer first, which means that the borders of Slovenia are drawn first – each facet will have the same extent and the borders will be visible in each facet. Next, the <code>slo_regions</code> layer is added and faceted by the <code>region_group</code> variable. This results in a map where each facet shows the GDP per capita for different region groups with the borders of Slovenia in the background.</p>
 <div class="cell" data-layout-align="center">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="fu"><a href="https://r-tmap.github.io/tmap/reference/tm_shape.html">tm_shape</a></span><span class="op">(</span><span class="va">slo_borders</span><span class="op">)</span> <span class="op">+</span></span>
 <span>  <span class="fu"><a href="https://r-tmap.github.io/tmap/reference/tm_polygons.html">tm_borders</a></span><span class="op">(</span>lwd <span class="op">=</span> <span class="fl">4</span><span class="op">)</span> <span class="op">+</span></span>
@@ -497,7 +497,7 @@ Figure&nbsp;16.4: Facets for one variable for different region groups.
 </div>
 </div>
 </div>
-<p>On the other hand, <a href="#fig-facets5" class="quarto-xref">Figure&nbsp;<span>16.5</span></a> has the <code>slo_regions_ts</code> layer first, which means that the GDP per capita is drawn first, and then the borders of Slovenia are added. This results in a map where each facet zooms into a specific region group, showing the GDP per capita for that group.</p>
+<p>On the other hand, <a href="#fig-facets5" class="quarto-xref">Figure&nbsp;<span>16.5</span></a> has the <code>slo_regions</code> layer first, which means that the GDP per capita is drawn first, and then the borders of Slovenia are added. This results in a map where each facet zooms into a specific region group, showing the GDP per capita for that group.</p>
 <div class="cell" data-layout-align="center">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="fu"><a href="https://r-tmap.github.io/tmap/reference/tm_shape.html">tm_shape</a></span><span class="op">(</span><span class="va">slo_regions</span><span class="op">)</span> <span class="op">+</span></span>
 <span>  <span class="fu"><a href="https://r-tmap.github.io/tmap/reference/tm_polygons.html">tm_polygons</a></span><span class="op">(</span><span class="st">"gdppercap"</span><span class="op">)</span> <span class="op">+</span></span>
@@ -515,7 +515,7 @@ Figure&nbsp;16.5: Facets for one variable limiting the view to a specific region
 </div>
 </div>
 </div>
-<p>What to do in case we want to keep the borders layer on the top, but also have its extent in every panel? In this case, we may either set the <code>slo_borders</code> layer as a main one (<code>tm_shape(slo_borders, is.main = TRUE)</code>; <a href="tm-shape.html#sec-shapes-hierarchy" class="quarto-xref"><span>Section 5.2</span></a>) or set the <code>free.coords</code> argument of <code><a href="https://r-tmap.github.io/tmap/reference/tm_facets.html">tm_facets()</a></code> to FALSE – then each facet will use the complete extent of the provided <code>slo_regions_ts</code> data.</p>
+<p>What to do in case we want to keep the borders layer on the top, but also have its extent in every panel? In this case, we may either set the <code>slo_borders</code> layer as a main one (<code>tm_shape(slo_borders, is.main = TRUE)</code>; <a href="tm-shape.html#sec-shapes-hierarchy" class="quarto-xref"><span>Section 5.2</span></a>) or set the <code>free.coords</code> argument of <code><a href="https://r-tmap.github.io/tmap/reference/tm_facets.html">tm_facets()</a></code> to FALSE – then each facet will use the complete extent of the provided <code>slo_regions</code> data.</p>
 <div class="cell" data-layout-align="center">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="fu"><a href="https://r-tmap.github.io/tmap/reference/tm_shape.html">tm_shape</a></span><span class="op">(</span><span class="va">slo_regions</span><span class="op">)</span> <span class="op">+</span></span>
 <span>  <span class="fu"><a href="https://r-tmap.github.io/tmap/reference/tm_polygons.html">tm_polygons</a></span><span class="op">(</span><span class="st">"gdppercap"</span><span class="op">)</span> <span class="op">+</span></span>
@@ -529,7 +529,7 @@ Figure&nbsp;16.5: Facets for one variable limiting the view to a specific region
 <p>The most common ones are:</p>
 <ul>
 <li>
-<code><a href="https://r-tmap.github.io/tmap/reference/tm_facets.html">tm_facets_wrap()</a></code> – creates facets that wrap around the specified variable – it can be thought as a one-dimensional grid of panels</li>
+<code><a href="https://r-tmap.github.io/tmap/reference/tm_facets.html">tm_facets_wrap()</a></code> – creates facets that wrap around the specified variable – it can be thought of as a one-dimensional grid of panels</li>
 <li>
 <code><a href="https://r-tmap.github.io/tmap/reference/tm_facets.html">tm_facets_grid()</a></code> – creates facets in a two-dimensional grid, where the specified variables define the rows and columns</li>
 </ul>

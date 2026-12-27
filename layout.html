@@ -100,9 +100,9 @@ div.csl-indent {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-367890937a35bb4eb4e0df33e603480e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-367890937a35bb4eb4e0df33e603480e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-367890937a35bb4eb4e0df33e603480e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light"><script id="quarto-search-options" type="application/json">{
+<link href="site_libs/bootstrap/bootstrap-882f2447ab2a9ef4491d2652e1bf9a22.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-882f2447ab2a9ef4491d2652e1bf9a22.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-882f2447ab2a9ef4491d2652e1bf9a22.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light"><script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
   "collapse-after": 3,
@@ -457,7 +457,7 @@ gtag('config', 'G-ER2GMPEJNF', { 'anonymize_ip': true});
 <span>    <span class="fu"><a href="https://r-tmap.github.io/tmap/reference/tm_title.html">tm_title</a></span><span class="op">(</span><span class="st">"Slovenia"</span><span class="op">)</span></span>
 <span><span class="va">tm</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
-<div id="fig-layout-example" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" data-fig-pos="t">
+<div id="fig-layout-example" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="t" data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure"><div aria-describedby="fig-layout-example-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="figures/fig-layout-example-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:100.0%" data-fig-pos="t">
 </div>
@@ -476,7 +476,7 @@ Figure&nbsp;12.1: A map of Slovenia with a default layout.
 <span>            outer.bg.color <span class="op">=</span> <span class="st">"forestgreen"</span>,</span>
 <span>            legend.bg.color <span class="op">=</span> <span class="st">"lightblue"</span><span class="op">)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
-<div id="fig-layout-colors" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" data-fig-pos="t">
+<div id="fig-layout-colors" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="t" data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure"><div aria-describedby="fig-layout-colors-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="figures/fig-layout-colors-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:100.0%" data-fig-pos="t">
 </div>
@@ -538,7 +538,7 @@ Figure&nbsp;12.3: Impact of the <code>color.saturation</code> argument on the ma
 </figcaption></figure>
 </div>
 </div>
-<p>The <code>color.sepia_intensity</code> argument allows to apply a sepia filter to the map. <!-- explain? --> Its value can be set between <code>0</code> and <code>1</code>, where <code>0</code> means no sepia filter (i.e., the map is colorful, default), and <code>1</code> means full sepia filter (i.e., the map is brownish) (<a href="#fig-layout-sepia" class="quarto-xref">Figure&nbsp;<span>12.4</span></a>). The sepia filter is a popular effect that gives the map a vintage look.</p>
+<p>The <code>color.sepia_intensity</code> argument allows applying a sepia filter to the map. <!-- explain? --> Its value can be set between <code>0</code> and <code>1</code>, where <code>0</code> means no sepia filter (i.e., the map is colorful, default), and <code>1</code> means full sepia filter (i.e., the map is brownish) (<a href="#fig-layout-sepia" class="quarto-xref">Figure&nbsp;<span>12.4</span></a>). The sepia filter is a popular effect that gives the map a vintage look.</p>
 <div class="cell" data-layout-nrow="3" data-layout-align="center">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="va">tm</span> <span class="op">+</span> </span>
 <span>  <span class="fu"><a href="https://r-tmap.github.io/tmap/reference/tm_layout.html">tm_layout</a></span><span class="op">(</span>color.sepia_intensity <span class="op">=</span> <span class="fl">0.4</span><span class="op">)</span></span>
@@ -653,7 +653,7 @@ Figure&nbsp;12.5: Impact of the <code>color_vision_deficiency_sim</code> argumen
 <span>            frame.alpha <span class="op">=</span> <span class="fl">0.6</span>,</span>
 <span>            frame.lwd <span class="op">=</span> <span class="fl">8</span><span class="op">)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<p>Other arguments that can be used to customize the frame are <code>frame.r</code> and <code>frame.double_line</code> (<a href="#fig-layout-frame-2" class="quarto-xref">Figure&nbsp;<span>12.6 (b)</span></a>). The first one makes the corners of the frame rounded – the value of <code>0</code> means no rounding, while <code>30</code> means that the corners are rounded with a radius of 30.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> <!-- -- units? ranges of values? --> <!-- from 0 to 180? try 180 as a footnote? --> The second one allows to add a second frame line around the frame.</p>
+<p>Other arguments that can be used to customize the frame are <code>frame.r</code> and <code>frame.double_line</code> (<a href="#fig-layout-frame-2" class="quarto-xref">Figure&nbsp;<span>12.6 (b)</span></a>). The first one makes the corners of the frame rounded – the value of <code>0</code> means no rounding, while <code>30</code> means that the corners are rounded with a radius of 30.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> <!-- -- units? ranges of values? --> <!-- from 0 to 180? try 180 as a footnote? --> The second one allows adding a second frame line around the frame.</p>
 <div class="cell" data-layout-align="center">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="va">tm</span> <span class="op">+</span> </span>
 <span>  <span class="fu"><a href="https://r-tmap.github.io/tmap/reference/tm_layout.html">tm_layout</a></span><span class="op">(</span>frame.r <span class="op">=</span> <span class="fl">30</span>,</span>
@@ -755,7 +755,7 @@ Figure&nbsp;12.7: Basic font families, and font faces implemented in the tmap pa
 <span class="header-section-number">12.3.2</span> Fonts available in <strong>tmap</strong>
 </h3>
 <p>Before we discuss how to set a font family and its face, it is important to highlight that a different set of fonts could exist for each operating system (and even each computer). Additionally, which fonts are available and how they are supported depends on the used <em>graphic device</em>. A graphic device is a place where a plot or map is rendered. Most commonly, it is some kind of screen device, where we can see our plot or map directly after running the R code. Other graphic devices allow for saving plots or maps as files in various formats (e.g., <code>.png</code>, <code>.jpg</code>, <code>.pdf</code>). Therefore, it is possible to get different fonts on your map on the screen, and a (slightly) different one when saved to a file. Visit <code><a href="https://rdrr.io/r/grDevices/Devices.html">?Devices</a></code> or read the Graphic Devices chapter of <span class="citation" data-cites="peng2016exploratory">Peng (<a href="references.html#ref-peng2016exploratory" role="doc-biblioref">2016</a>)</span> to learn more about graphic devices.</p>
-<p>The <strong>tmap</strong> package has two mechanisms to select a font family. The first one is by specifying one of three general font families: <code>"serif"</code>, <code>"sans"</code>, or <code>"monospace"</code>. It tries to match the selected general font family with a font family existing on the operating system<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a>. For example, <code>"serif"</code> could be the <code>"Times"</code> font family, <code>"sans"</code> – <code>"Helvetica"</code> or <code>"Arial"</code>, and <code>"monospace"</code> – <code>"Courier"</code> (<a href="#fig-fonts-1" class="quarto-xref">Figure&nbsp;<span>12.7 (a)</span></a>). The second mechanism allows to select a font family based on its name (e.g., <code>"Times"</code> or <code>"Palatino"</code>). Next, a member of the selected font families can be selected with one of the font faces: <code>"plain"</code>, <code>"italic"</code>, <code>"bold"</code>, and <code>"bold.italic"</code> (<a href="#fig-fonts-2" class="quarto-xref">Figure&nbsp;<span>12.7 (b)</span></a>).</p>
+<p>The <strong>tmap</strong> package has two mechanisms to select a font family. The first one is by specifying one of three general font families: <code>"serif"</code>, <code>"sans"</code>, or <code>"monospace"</code>. It tries to match the selected general font family with a font family existing on the operating system<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a>. For example, <code>"serif"</code> could be the <code>"Times"</code> font family, <code>"sans"</code> – <code>"Helvetica"</code> or <code>"Arial"</code>, and <code>"monospace"</code> – <code>"Courier"</code> (<a href="#fig-fonts-1" class="quarto-xref">Figure&nbsp;<span>12.7 (a)</span></a>). The second mechanism allows selecting a font family based on its name (e.g., <code>"Times"</code> or <code>"Palatino"</code>). Next, a member of the selected font families can be selected with one of the font faces: <code>"plain"</code>, <code>"italic"</code>, <code>"bold"</code>, and <code>"bold.italic"</code> (<a href="#fig-fonts-2" class="quarto-xref">Figure&nbsp;<span>12.7 (b)</span></a>).</p>
 <!-- build-in fonts only -->
 <p>As mentioned before, available fonts depend on the computer setup (including operating system) and the used graphics device. Fonts available on the operating system can be checked with the <code><a href="https://systemfonts.r-lib.org/reference/system_fonts.html">system_fonts()</a></code> function of the <strong>systemfonts</strong> package <span class="citation" data-cites="R-systemfonts">(<a href="references.html#ref-R-systemfonts" role="doc-biblioref">Pedersen et al. 2021</a>)</span> (result not shown).</p>
 <div class="cell" data-layout-align="center">
@@ -775,7 +775,7 @@ Figure&nbsp;12.7: Basic font families, and font faces implemented in the tmap pa
 <span>        text.fontfamily <span class="op">=</span> <span class="st">"serif"</span></span>
 <span>    <span class="op">)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<p>The second way is to specify just some text elements independently (<a href="#fig-mfonts-2" class="quarto-xref">Figure&nbsp;<span>12.8 (b)</span></a>). Many <strong>tmap</strong> functions, such as <code><a href="https://r-tmap.github.io/tmap/reference/tm_text.html">tm_text()</a></code> or <code><a href="https://r-tmap.github.io/tmap/reference/tm_credits.html">tm_credits()</a></code>, have their own <code>fontfamily</code> and <code>fontface</code> arguments that can be adjusted. Additionally, <code><a href="https://r-tmap.github.io/tmap/reference/tm_layout.html">tm_layout()</a></code> allows to customize fonts for other map elements using prefixed arguments, such as, <code>title.fontface</code> or <code>legend.title.fontfamily</code>.</p>
+<p>The second way is to specify just some text elements independently (<a href="#fig-mfonts-2" class="quarto-xref">Figure&nbsp;<span>12.8 (b)</span></a>). Many <strong>tmap</strong> functions, such as <code><a href="https://r-tmap.github.io/tmap/reference/tm_text.html">tm_text()</a></code> or <code><a href="https://r-tmap.github.io/tmap/reference/tm_credits.html">tm_credits()</a></code>, have their own <code>fontfamily</code> and <code>fontface</code> arguments that can be adjusted. Additionally, <code><a href="https://r-tmap.github.io/tmap/reference/tm_layout.html">tm_layout()</a></code> allows customizing fonts for other map elements using prefixed arguments, such as, <code>title.fontface</code> or <code>legend.title.fontfamily</code>.</p>
 <div class="cell" data-layout-align="center">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb11"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="va">tm</span> <span class="op">+</span></span>
 <span>    <span class="fu"><a href="https://r-tmap.github.io/tmap/reference/tm_layout.html">tm_layout</a></span><span class="op">(</span></span>
@@ -882,7 +882,7 @@ Figure&nbsp;12.9: Impact of the scale argument on the map layout.
 <span><span class="co">#&gt; - thick       component position (legend, scalebar, etc.)</span></span>
 <span><span class="co">#&gt; - thin        component-element position (e.g. legend items)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
-<div id="fig-design-mode" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" data-fig-pos="t">
+<div id="fig-design-mode" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="t" data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure"><div aria-describedby="fig-design-mode-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="figures/fig-design-mode-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:100.0%" data-fig-pos="t">
 </div>
@@ -899,85 +899,64 @@ Figure&nbsp;12.10: A map of Slovenia in the design mode.
 Table&nbsp;12.1: Color codings of the design mode.
 </figcaption><div aria-describedby="tbl-color-codings-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell-output-display">
-<script src="https://cdn.jsdelivr.net/gh/vincentarelbundock/tinytable@main/inst/tinytable.js"></script><script>
-      // Create table-specific functions using external factory
-      const tableFns_a933reijib8vrvnqrh6m = TinyTable.createTableFunctions("tinytable_a933reijib8vrvnqrh6m");
-      // tinytable span after
-      window.addEventListener('load', function () {
-          var cellsToStyle = [
-            // tinytable style arrays after
-          { positions: [ { i: '8', j: 2 } ], css_id: 'tinytable_css_rn2k91wbksbioqpvi1eg',}, 
-          { positions: [ { i: '8', j: 1 } ], css_id: 'tinytable_css_w8xlu6qj95r2gsz3zw99',}, 
-          { positions: [ { i: '7', j: 1 } ], css_id: 'tinytable_css_5bpfbwo6a6k1rkxen65b',}, 
-          { positions: [ { i: '6', j: 1 } ], css_id: 'tinytable_css_u9ikl7klwjkvvihwo1q4',}, 
-          { positions: [ { i: '5', j: 1 } ], css_id: 'tinytable_css_0kd92z6fexbqek3jygi4',}, 
-          { positions: [ { i: '4', j: 1 } ], css_id: 'tinytable_css_uny5tgc8c49dgakiy6ik',}, 
-          { positions: [ { i: '3', j: 1 } ], css_id: 'tinytable_css_cafct91ylney7yp3stpu',}, 
-          { positions: [ { i: '2', j: 1 } ], css_id: 'tinytable_css_hdtqqntbixr2ajmak7op',}, 
-          { positions: [ { i: '1', j: 1 } ], css_id: 'tinytable_css_e8tbo76mol2ux1yg4ym9',}, 
-          { positions: [ { i: '0', j: 1 }, { i: '0', j: 2 } ], css_id: 'tinytable_css_vioilvd4p0ib5oxlhffq',}, 
-          ];
-
-          // Loop over the arrays to style the cells
-          cellsToStyle.forEach(function (group) {
-              group.positions.forEach(function (cell) {
-                  tableFns_a933reijib8vrvnqrh6m.styleCell(cell.i, cell.j, group.css_id);
-              });
-          });
-      });
-    </script><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/vincentarelbundock/tinytable@main/inst/tinytable.css">
+<script src="https://cdn.jsdelivr.net/gh/vincentarelbundock/tinytable@e1962c53e1a4580d52476ab6b6c5336504022eec/inst/assets/tinytable.js"></script><script>
+      // The table is complete without scripts. Only adapt rules to live theme changes.
+      if (window.TinyTableRules) {
+        window.TinyTableRules.tables.add("tinytable_ujl3j6gkakit86miyjox");
+        window.addEventListener("load", window.TinyTableRules.watch, { once: true });
+      }
+    </script><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/vincentarelbundock/tinytable@e1962c53e1a4580d52476ab6b6c5336504022eec/inst/assets/tinytable.css">
 <style>
-    /* tinytable css entries after */
-    #tinytable_a933reijib8vrvnqrh6m td.tinytable_css_rn2k91wbksbioqpvi1eg, #tinytable_a933reijib8vrvnqrh6m th.tinytable_css_rn2k91wbksbioqpvi1eg {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 0; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.08em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.1em; --line-type-bottom: solid; --line-type-left: solid; --line-type-right: solid; --line-type-top: solid; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%;  }
-    #tinytable_a933reijib8vrvnqrh6m td.tinytable_css_w8xlu6qj95r2gsz3zw99, #tinytable_a933reijib8vrvnqrh6m th.tinytable_css_w8xlu6qj95r2gsz3zw99 {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 0; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.08em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.1em; --line-type-bottom: solid; --line-type-left: solid; --line-type-right: solid; --line-type-top: solid; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%; ; background-color: #FFFF99 }
-    #tinytable_a933reijib8vrvnqrh6m td.tinytable_css_5bpfbwo6a6k1rkxen65b, #tinytable_a933reijib8vrvnqrh6m th.tinytable_css_5bpfbwo6a6k1rkxen65b { background-color: #FDBF6F }
-    #tinytable_a933reijib8vrvnqrh6m td.tinytable_css_u9ikl7klwjkvvihwo1q4, #tinytable_a933reijib8vrvnqrh6m th.tinytable_css_u9ikl7klwjkvvihwo1q4 { background-color: #E31A1C }
-    #tinytable_a933reijib8vrvnqrh6m td.tinytable_css_0kd92z6fexbqek3jygi4, #tinytable_a933reijib8vrvnqrh6m th.tinytable_css_0kd92z6fexbqek3jygi4 { background-color: #FB9A99 }
-    #tinytable_a933reijib8vrvnqrh6m td.tinytable_css_uny5tgc8c49dgakiy6ik, #tinytable_a933reijib8vrvnqrh6m th.tinytable_css_uny5tgc8c49dgakiy6ik { background-color: #33A02C }
-    #tinytable_a933reijib8vrvnqrh6m td.tinytable_css_cafct91ylney7yp3stpu, #tinytable_a933reijib8vrvnqrh6m th.tinytable_css_cafct91ylney7yp3stpu { background-color: #B2DF8A }
-    #tinytable_a933reijib8vrvnqrh6m td.tinytable_css_hdtqqntbixr2ajmak7op, #tinytable_a933reijib8vrvnqrh6m th.tinytable_css_hdtqqntbixr2ajmak7op { background-color: #1F78B4 }
-    #tinytable_a933reijib8vrvnqrh6m td.tinytable_css_e8tbo76mol2ux1yg4ym9, #tinytable_a933reijib8vrvnqrh6m th.tinytable_css_e8tbo76mol2ux1yg4ym9 { background-color: #A6CEE3 }
-    #tinytable_a933reijib8vrvnqrh6m td.tinytable_css_vioilvd4p0ib5oxlhffq, #tinytable_a933reijib8vrvnqrh6m th.tinytable_css_vioilvd4p0ib5oxlhffq {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 1; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.05em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.08em; --line-type-bottom: solid; --line-type-left: solid; --line-type-right: solid; --line-type-top: solid; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%;  }
+    #tinytable_ujl3j6gkakit86miyjox td.tinytable_css_1, #tinytable_ujl3j6gkakit86miyjox th.tinytable_css_1 {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 0; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.08em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.1em; --line-type-bottom: solid; --line-type-left: solid; --line-type-right: solid; --line-type-top: solid; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%;  }
+    #tinytable_ujl3j6gkakit86miyjox td.tinytable_css_2, #tinytable_ujl3j6gkakit86miyjox th.tinytable_css_2 {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 0; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.08em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.1em; --line-type-bottom: solid; --line-type-left: solid; --line-type-right: solid; --line-type-top: solid; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%; ; background-color: #FFFF99; --tt-line-color: var(--tt-print-line, black) }
+    #tinytable_ujl3j6gkakit86miyjox td.tt-s3, #tinytable_ujl3j6gkakit86miyjox th.tt-s3 { position: relative; background-color: #FDBF6F; --tt-line-color: var(--tt-print-line, black) }
+    #tinytable_ujl3j6gkakit86miyjox td.tt-s4, #tinytable_ujl3j6gkakit86miyjox th.tt-s4 { position: relative; background-color: #E31A1C; --tt-line-color: var(--tt-print-line, white) }
+    #tinytable_ujl3j6gkakit86miyjox td.tt-s5, #tinytable_ujl3j6gkakit86miyjox th.tt-s5 { position: relative; background-color: #FB9A99; --tt-line-color: var(--tt-print-line, black) }
+    #tinytable_ujl3j6gkakit86miyjox td.tt-s6, #tinytable_ujl3j6gkakit86miyjox th.tt-s6 { position: relative; background-color: #33A02C; --tt-line-color: var(--tt-print-line, black) }
+    #tinytable_ujl3j6gkakit86miyjox td.tt-s7, #tinytable_ujl3j6gkakit86miyjox th.tt-s7 { position: relative; background-color: #B2DF8A; --tt-line-color: var(--tt-print-line, black) }
+    #tinytable_ujl3j6gkakit86miyjox td.tt-s8, #tinytable_ujl3j6gkakit86miyjox th.tt-s8 { position: relative; background-color: #1F78B4; --tt-line-color: var(--tt-print-line, white) }
+    #tinytable_ujl3j6gkakit86miyjox td.tt-s9, #tinytable_ujl3j6gkakit86miyjox th.tt-s9 { position: relative; background-color: #A6CEE3; --tt-line-color: var(--tt-print-line, black) }
+    #tinytable_ujl3j6gkakit86miyjox td.tinytable_css_10, #tinytable_ujl3j6gkakit86miyjox th.tinytable_css_10 {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 1; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.05em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.08em; --line-type-bottom: solid; --line-type-left: solid; --line-type-right: solid; --line-type-top: solid; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%;  }
     </style>
 <div class="container">
-      <table class="tinytable" id="tinytable_a933reijib8vrvnqrh6m" style="width: auto; margin-left: auto; margin-right: auto;" data-quarto-disable-processing="true">
+      <table class="tinytable" id="tinytable_ujl3j6gkakit86miyjox" style="width: auto; margin-left: auto; margin-right: auto;" data-quarto-disable-processing="true">
 <thead><tr>
-<th scope="col" data-row="0" data-col="1">Color</th>
-                <th scope="col" data-row="0" data-col="2">Element</th>
+<th scope="col" data-row="0" data-col="1" class="tinytable_css_10">Color</th>
+                <th scope="col" data-row="0" data-col="2" class="tinytable_css_10">Element</th>
               </tr></thead>
 <tbody>
 <tr>
-<td data-row="1" data-col="1"></td>
-                  <td data-row="1" data-col="2">Outer margins</td>
-                </tr>
+<td data-row="1" data-col="1" class="tt-s9"></td>
+<td data-row="1" data-col="2">Outer margins</td>
+</tr>
 <tr>
-<td data-row="2" data-col="1"></td>
-                  <td data-row="2" data-col="2">Buffers around outside cells</td>
-                </tr>
+<td data-row="2" data-col="1" class="tt-s8"></td>
+<td data-row="2" data-col="2">Buffers around outside cells</td>
+</tr>
 <tr>
-<td data-row="3" data-col="1"></td>
-                  <td data-row="3" data-col="2">Outside cells</td>
-                </tr>
+<td data-row="3" data-col="1" class="tt-s7"></td>
+<td data-row="3" data-col="2">Outside cells</td>
+</tr>
 <tr>
-<td data-row="4" data-col="1"></td>
-                  <td data-row="4" data-col="2">X and Y labels</td>
-                </tr>
+<td data-row="4" data-col="1" class="tt-s6"></td>
+<td data-row="4" data-col="2">X and Y labels</td>
+</tr>
 <tr>
-<td data-row="5" data-col="1"></td>
-                  <td data-row="5" data-col="2">Panels</td>
-                </tr>
+<td data-row="5" data-col="1" class="tt-s5"></td>
+<td data-row="5" data-col="2">Panels</td>
+</tr>
 <tr>
-<td data-row="6" data-col="1"></td>
-                  <td data-row="6" data-col="2">Margins for outside grid labels</td>
-                </tr>
+<td data-row="6" data-col="1" class="tt-s4"></td>
+<td data-row="6" data-col="2">Margins for outside grid labels</td>
+</tr>
 <tr>
-<td data-row="7" data-col="1"></td>
-                  <td data-row="7" data-col="2">Margins around maps for grid labels</td>
-                </tr>
+<td data-row="7" data-col="1" class="tt-s3"></td>
+<td data-row="7" data-col="2">Margins around maps for grid labels</td>
+</tr>
 <tr>
-<td data-row="8" data-col="1"></td>
-                  <td data-row="8" data-col="2">Map area</td>
-                </tr>
+<td data-row="8" data-col="1" class="tinytable_css_2"></td>
+<td data-row="8" data-col="2" class="tinytable_css_1">Map area</td>
+</tr>
 </tbody>
 </table>
 </div>
