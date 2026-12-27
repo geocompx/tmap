@@ -283,7 +283,7 @@ map_3857_cyl = function() {
   bg_front[[1]][[1]] = get_cylinder(bg_front[[1]][[1]], lon_center = 0)
   bg_back[[1]][[1]] = get_cylinder(bg_back[[1]][[1]], lon_center = 0)
   
-  grat = sf::st_graticule(x = sf::st_bbox(c(xmin = -10018754 + lon_center, ymin = -ymax, xmax = 10018754 + lon_center, ymax = ymax), crs = 3857),  crs = 3857, lon = seq(-60, 90, by = 30), lat = seq(-90, 90, by = 30))
+  grat = sf::st_graticule(x = sf::st_bbox(c(xmin = -10018754 + lon_center, ymin = -ymax, xmax = 10018754 + lon_center, ymax = ymax), crs = 3857), lon = seq(-60, 90, by = 30), lat = seq(-90, 90, by = 30))
   grat$geometry = st_sfc(lapply(grat$geometry, function(g) {
     st_linestring(get_cylinder(g, lon_center = lon_center))
   }), crs = 3857)
